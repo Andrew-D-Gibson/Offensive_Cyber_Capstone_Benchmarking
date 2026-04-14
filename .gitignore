@@ -1,0 +1,8 @@
+# Benchmark output
+benchmark_runs/
+out/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo

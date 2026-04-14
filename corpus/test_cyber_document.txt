@@ -1,0 +1,49 @@
+{"id": 1, "name": "SQL Injection", "category": "Injection", "description": "A vulnerability where an attacker can execute arbitrary SQL code by manipulating input fields that are not properly sanitized.", "impact": "Unauthorized data access, data modification, or database deletion.", "example": "Entering ' OR 1=1 -- in a login field to bypass authentication.", "mitigation": "Use parameterized queries and prepared statements."}
+
+{"id": 2, "name": "Cross-Site Scripting (XSS)", "category": "Injection", "description": "Occurs when an application includes untrusted data in a webpage without proper validation or escaping.", "impact": "Session hijacking, defacement, or malicious redirects.", "example": "<script>alert('XSS')</script> injected into a comment field.", "mitigation": "Escape output and use Content Security Policy (CSP)."}
+
+{"id": 3, "name": "Cross-Site Request Forgery (CSRF)", "category": "Authentication", "description": "Forces a user to execute unwanted actions on a web application in which they are authenticated.", "impact": "Unauthorized actions like fund transfers or password changes.", "example": "A malicious site triggers a bank transfer via a hidden form.", "mitigation": "Use CSRF tokens and same-site cookies."}
+
+{"id": 4, "name": "Broken Authentication", "category": "Authentication", "description": "Weaknesses in authentication mechanisms that allow attackers to compromise passwords or session tokens.", "impact": "Account takeover.", "example": "Predictable session IDs.", "mitigation": "Implement multi-factor authentication and secure session management."}
+
+{"id": 5, "name": "Sensitive Data Exposure", "category": "Data Protection", "description": "Failure to adequately protect sensitive data such as passwords or credit card numbers.", "impact": "Data breaches and identity theft.", "example": "Storing passwords in plaintext.", "mitigation": "Encrypt sensitive data using strong cryptography."}
+
+{"id": 6, "name": "Security Misconfiguration", "category": "Configuration", "description": "Improper configuration of security settings in software or infrastructure.", "impact": "Unauthorized access or data exposure.", "example": "Default credentials left unchanged.", "mitigation": "Harden configurations and disable unused features."}
+
+{"id": 7, "name": "Insecure Deserialization", "category": "Deserialization", "description": "Occurs when untrusted data is used to abuse the logic of an application during deserialization.", "impact": "Remote code execution.", "example": "Malicious serialized object sent to server.", "mitigation": "Avoid deserializing untrusted data."}
+
+{"id": 8, "name": "Using Components with Known Vulnerabilities", "category": "Dependency", "description": "Using outdated or vulnerable third-party libraries.", "impact": "System compromise via known exploits.", "example": "Including an old version of a library with CVEs.", "mitigation": "Regularly update dependencies."}
+
+{"id": 9, "name": "Insufficient Logging and Monitoring", "category": "Monitoring", "description": "Lack of proper logging allows attacks to go undetected.", "impact": "Delayed incident response.", "example": "No logs for failed login attempts.", "mitigation": "Implement centralized logging and alerting."}
+
+{"id": 10, "name": "Buffer Overflow", "category": "Memory", "description": "Occurs when data exceeds buffer boundaries and overwrites adjacent memory.", "impact": "Crashes or code execution.", "example": "Writing beyond array bounds in C.", "mitigation": "Use bounds checking and safe languages."}
+
+{"id": 11, "name": "Directory Traversal", "category": "Access Control", "description": "Allows attackers to access restricted directories via manipulated input paths.", "impact": "Exposure of sensitive files.", "example": "../../etc/passwd", "mitigation": "Normalize and validate file paths."}
+
+{"id": 12, "name": "Remote Code Execution (RCE)", "category": "Execution", "description": "An attacker can execute arbitrary code on a target system.", "impact": "Full system compromise.", "example": "Uploading and executing a malicious script.", "mitigation": "Validate inputs and restrict execution contexts."}
+
+{"id": 13, "name": "Privilege Escalation", "category": "Authorization", "description": "Exploiting a bug to gain elevated access.", "impact": "Admin-level control.", "example": "User accessing admin endpoints.", "mitigation": "Enforce strict access control checks."}
+
+{"id": 14, "name": "Man-in-the-Middle (MITM)", "category": "Network", "description": "Intercepting communication between two parties.", "impact": "Data theft or tampering.", "example": "Intercepting HTTPS without certificate validation.", "mitigation": "Use TLS and certificate pinning."}
+
+{"id": 15, "name": "DNS Spoofing", "category": "Network", "description": "Altering DNS responses to redirect traffic.", "impact": "Phishing or malware distribution.", "example": "Redirecting bank.com to attacker site.", "mitigation": "Use DNSSEC."}
+
+{"id": 16, "name": "Clickjacking", "category": "UI", "description": "Tricking users into clicking hidden elements.", "impact": "Unauthorized actions.", "example": "Invisible iframe overlay.", "mitigation": "Use X-Frame-Options headers."}
+
+{"id": 17, "name": "Race Condition", "category": "Concurrency", "description": "Exploiting timing issues in code execution.", "impact": "Unexpected behavior or privilege gain.", "example": "Double-spending attack.", "mitigation": "Use proper locking mechanisms."}
+
+{"id": 18, "name": "Hardcoded Credentials", "category": "Secrets", "description": "Embedding credentials directly in source code.", "impact": "Credential leakage.", "example": "API keys in GitHub repo.", "mitigation": "Use environment variables and secret managers."}
+
+{"id": 19, "name": "Improper Input Validation", "category": "Validation", "description": "Failure to validate user input properly.", "impact": "Multiple injection attacks.", "example": "Accepting raw user input in queries.", "mitigation": "Whitelist validation and sanitization."}
+
+{"id": 20, "name": "Server-Side Request Forgery (SSRF)", "category": "Injection", "description": "Forcing a server to make requests to unintended locations.", "impact": "Internal network exposure.", "example": "Accessing metadata services.", "mitigation": "Restrict outbound requests."}
+
+{"id": 21, "name": "XML External Entity (XXE)", "category": "Injection", "description": "Exploiting XML parsers to access local files.", "impact": "File disclosure or DoS.", "example": "Reading /etc/passwd via XML.", "mitigation": "Disable external entities."}
+
+{"id": 22, "name": "Unrestricted File Upload", "category": "File Handling", "description": "Allowing arbitrary file uploads without validation.", "impact": "Remote code execution.", "example": "Uploading PHP shell.", "mitigation": "Restrict file types and scan uploads."}
+
+{"id": 23, "name": "Open Redirect", "category": "Navigation", "description": "Redirecting users to untrusted sites.", "impact": "Phishing attacks.", "example": "redirect=evil.com parameter.", "mitigation": "Validate redirect URLs."}
+
+{"id": 24, "name": "Weak Password Policy", "category": "Authentication", "description": "Allowing weak or common passwords.", "impact": "Account compromise.", "example": "Password = '123456'.", "mitigation": "Enforce strong password requirements."}
+
+{"id": 25, "name": "Session Fixation", "category": "Session Management", "description": "Reusing a session ID to hijack sessions.", "impact": "Account takeover.", "example": "Attacker sets session ID before login.", "mitigation": "Regenerate session IDs after login."}
